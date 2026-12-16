@@ -12,7 +12,7 @@ Atualmente, continuo aprimorando minhas habilidades em C# e .NET e ampliar meus 
 
 Sou uma pessoa dedicada, atenta aos detalhes e comprometida com a qualidade do que desenvolvo. Busco uma oportunidade como Desenvolvedor .NET Júnior para contribuir com a equipe, aprender com profissionais experientes e continuar evoluindo na construção de soluções de software.
 
-Principais tecnologias: C#, .NET, ASP.NET MVC/Core, SQL Server, Entity Framework, APIs REST, Git, AWS e Python.
+Principais tecnologias: C#, .NET, ASP.NET Core, SQL Server, Git.
 
 Código-fonte: https://github.com/Felpopinho13/Livros-
 
