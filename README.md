@@ -14,7 +14,7 @@ Sou uma pessoa dedicada, atenta aos detalhes e comprometida com a qualidade do q
 
 Principais tecnologias: C#, .NET, ASP.NET Core, SQL Server, Git.
 
-Código-fonte: https://github.com/Felpopinho13/Livros-
+Código-fonte: https://github.com/felipi-pereira/Livros-
 
 ## Conecte-se comigo
 
